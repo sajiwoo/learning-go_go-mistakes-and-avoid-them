@@ -1,11 +1,14 @@
 package main
 
 import (
-	pointer "go-mistakes-and-avoid/pointer"
+	"go-mistakes-and-avoid/gointerface"
 )
 
 func main() {
 	// pointer.PocSlice()
 	// pointer.PocPointerStreamFile()
-	pointer.PocReceiver()
+	// pointer.PocReceiver()
+	// pointer.PocNil()
+	// gostructs.PocNestedMethodReceiver()
+	gointerface.PocInterface()
 }
